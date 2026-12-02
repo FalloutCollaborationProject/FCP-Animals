@@ -167,6 +167,7 @@
 
     <QuestScriptDef ParentName="FCP_Quest_PawnRescueAnimal_Base">
         <defName>FCP_Quest_PawnRescueAnimal_Small</defName>
+        <label>rescue an animal (small)</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>50</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>
@@ -213,6 +214,7 @@
 
     <QuestScriptDef ParentName="FCP_Quest_PawnRescueAnimal_Base">
         <defName>FCP_Quest_PawnRescueAnimal_Medium</defName>
+        <label>rescue an animal (medium)</label>
         <rootSelectionWeight>0.8</rootSelectionWeight>
         <rootMinPoints>75</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>
@@ -259,6 +261,7 @@
 
     <QuestScriptDef ParentName="FCP_Quest_PawnRescueAnimal_Base">
         <defName>FCP_Quest_PawnRescueAnimal_Large</defName>
+        <label>rescue an animal (large)</label>
         <rootSelectionWeight>0.5</rootSelectionWeight>
         <rootMinPoints>125</rootMinPoints>
         <defaultChallengeRating>3</defaultChallengeRating>
@@ -305,6 +308,7 @@
 
     <QuestScriptDef ParentName="FCP_Quest_PawnRescueAnimal_Base">
         <defName>FCP_Quest_PawnRescueAnimal</defName>
+        <label>rescue an animal</label>
         <rootSelectionWeight>0.0</rootSelectionWeight>
         <rootMinPoints>50</rootMinPoints>
         <!--defaultChallengeRating>1</defaultChallengeRating-->
